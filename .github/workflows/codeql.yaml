@@ -3,7 +3,8 @@ name: "CodeQL"
 on:
   push:
     branches:
-      - master
+      - master MIguelzin Na RLk Da ELizabeth mendes Vitoria 07/09/2010
+    
   pull_request:
     branches:
       - master
